@@ -55,13 +55,13 @@
 
 <p align="center">
   
-<a href="https://discord.com/channels/@me/729424807296499822">
+<a href="https://discord.com/channels/@me/72942480729649982">
  <img height="30" src="https://img.shields.io/badge/-Unicorn✨-5865F2?style=for-the-badge&logo=discord&logoColor=white&link=hhttps://discord.com/channels/@me/729424807296499822"/>
 </a>
-<a href="mailto: bb.abdulaziz@gmail.com">
+<a href="mailto: getfucked@mail.com">
  <img height="30" src="https://img.shields.io/badge/-4bdul4ziz-c14438?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:bb.abdulaziz@gmail.com"/>
 </a>
-<a href="https://www.linkedin.com/in/abdul-aziz-a-b-7612661b3/">
+<a href="#">
  <img height="30" src="https://img.shields.io/badge/-AbdulAziz-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/abdul-aziz-a-b-7612661b3/"/>
 </a>
  <a href="https://twitter.com/AerialUni">
